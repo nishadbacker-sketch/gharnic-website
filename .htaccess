@@ -1,0 +1,4 @@
+RewriteEngine On
+RewriteRule ^full-page-embed/?$ / [R=301,L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^assets/hero-banana-chips\.png$ assets/hero-image.php [L]
