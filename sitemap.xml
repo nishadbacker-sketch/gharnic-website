@@ -1,2 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://www.gharnic.com/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.gharnic.com/</loc></url>
+  <url><loc>https://www.gharnic.com/nendra-banana-chips.html</loc></url>
+  <url><loc>https://www.gharnic.com/potato-chips.html</loc></url>
+  <url><loc>https://www.gharnic.com/sweet-banana-chips.html</loc></url>
+  <url><loc>https://www.gharnic.com/tapioca-chips.html</loc></url>
+  <url><loc>https://www.gharnic.com/sweet-potato-chips.html</loc></url>
+  <url><loc>https://www.gharnic.com/pani-puri-kit.html</loc></url>
+</urlset>
