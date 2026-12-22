@@ -474,16 +474,13 @@
         </div>
       </div>
 
-      <div class="marquee" aria-hidden="true"><div id="mq"></div></div>
+      
 
     </main>
 
 
     <script>
-      document.getElementById("mq").textContent =
-        "Fry \u2022 Mix \u2022 Fill \u2022 Crunch \u2022 Pani puri at home in 10 minutes \u2022 Kerala-style snacks \u2022 ".repeat(
-          8,
-        );
+      
       document.querySelectorAll("[data-wa]").forEach((a) => {
         a.href =
           "https://wa.me/919605129500?text=" + encodeURIComponent(a.dataset.wa);
