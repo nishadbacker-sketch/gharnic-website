@@ -482,7 +482,26 @@
       name="google-site-verification"
       content="ThkslnzENPjFZnpfvvvlSpktctwNHT3ZVZJFKUf5z3g"
     />
-  </head>
+  <style id="gharnic-footer-style">
+/* Compact GHARNIC footer — shared across catalogue pages */
+.gharnic-footer{background:var(--charcoal,#555a57);color:#fff;padding:26px 0 14px}
+.gharnic-footer .gh-footer-grid{display:grid;grid-template-columns:1.25fr .8fr 1.15fr;gap:32px;align-items:start;padding-bottom:20px}
+.gharnic-footer .gh-footer-brand .logo{width:150px;max-width:100%;height:auto;display:block}
+.gharnic-footer h2{color:#fff;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px;line-height:1.4}
+.gharnic-footer p,.gharnic-footer li,.gharnic-footer a{font-size:12px;line-height:1.55;color:#f1f3ef}
+.gharnic-footer p{margin:0 0 8px}
+.gharnic-footer .gh-footer-brand p{margin-top:12px}
+.gharnic-footer ul{display:grid;gap:5px;list-style:none;padding:0;margin:0}
+.gharnic-footer a:hover,.gharnic-footer a:focus-visible{color:var(--lime,#c0e84f);text-decoration:underline}
+.gharnic-footer .gh-footer-contact strong{color:#fff}
+.gharnic-footer .gh-footer-contact .gh-footer-enquiry{color:var(--lime,#c0e84f);font-weight:700}
+.gharnic-footer .gh-footer-legal{border-top:1px solid rgba(255,255,255,.22);display:flex;justify-content:space-between;align-items:center;gap:8px 22px;flex-wrap:wrap;padding-top:12px;color:#f1f3ef;font-size:12px;line-height:1.5}
+.gharnic-footer .gh-footer-legal strong{color:var(--lime,#c0e84f)}
+.gharnic-footer .credits{margin:10px 0 0;color:#e1e5df;font-size:11px;line-height:1.5}
+@media(max-width:760px){.gharnic-footer .gh-footer-grid{grid-template-columns:1fr 1fr;gap:22px}.gharnic-footer .gh-footer-brand{grid-column:1/-1}}
+@media(max-width:440px){.gharnic-footer .gh-footer-grid{grid-template-columns:1fr;gap:18px}.gharnic-footer .gh-footer-brand{grid-column:auto}.gharnic-footer .gh-footer-legal{align-items:flex-start;flex-direction:column;gap:5px}}
+</style>
+</head>
   <body>
     <header>
       <div class="wrap nav">
@@ -846,27 +865,40 @@
         </div>
       </section>
     </main>
-    <footer>
-      <div class="wrap">
-        <div class="footer-row">
-          <div>
-            <img alt="GHARNIC logo" class="logo" src="assets/logo.png" />
-            <p>Delicious moments start here.</p>
-          </div>
-          <div>
-            <strong>Contact</strong><p><strong>GST:</strong> 32BPYPH0950J1ZN</p><p>Perumbilavu–Pazhanji Road<br />Thrissur, Kerala 680519</p><p><strong>Working Hours:</strong><br />Daily, 9:00 AM – 6:00 PM</p>
-            <p>WhatsApp: +91 9605129500</p>
-            <p><a href="https://wa.me/919605129500">Send an enquiry</a></p>
-          </div>
-        </div>
-        <div class="credits">
-          Product photographs: white-background studio-style representative
+    <footer class="gharnic-footer">
+  <div class="wrap">
+    <div class="gh-footer-grid">
+      <div class="gh-footer-brand">
+        <a href="#home" aria-label="GHARNIC home"><img alt="GHARNIC logo" class="logo" src="assets/logo.png" /></a>
+        <p>Delicious moments start here.</p>
+      </div>
+      <div class="gh-footer-navigation" role="navigation" aria-label="Footer navigation">
+        <h2>Quick Navigation</h2>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#about">About GHARNIC</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="gh-footer-contact">
+        <h2>Contact</h2>
+        <p>Perumbilavu–Pazhanji Road<br />Thrissur, Kerala 680519</p>
+        <p><strong>Working Hours:</strong><br />Daily, 9:00 AM – 6:00 PM</p>
+        <p><a href="https://wa.me/919605129500">WhatsApp: +91 9605129500</a></p>
+        <p><a class="gh-footer-enquiry" href="https://wa.me/919605129500">Send an enquiry</a></p>
+      </div>
+    </div>
+    <div class="gh-footer-legal">
+      <span>© GHARNIC. All rights reserved.</span>
+      <span><strong>GST:</strong> 32BPYPH0950J1ZN</span>
+    </div>
+    <div class="credits">Product photographs: white-background studio-style representative
           images for the GHARNIC catalogue. Final product appearance may vary by
           supplier batch; use approved pack/product photographs before retail
-          launch.
-        </div>
-      </div>
-    </footer>
+          launch.</div>
+  </div>
+</footer>
     <a
       aria-label="Enquire on WhatsApp"
       class="wa-float"
