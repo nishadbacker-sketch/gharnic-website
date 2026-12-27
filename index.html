@@ -388,6 +388,39 @@
         aspect-ratio: 4/3;
         object-position: center;
       }
+
+      /* Refined Pani Puri hero: original artwork, GHARNIC colour palette. */
+      .gharnic-hero-motion {
+        position: relative;
+        min-width: 0;
+        height: 420px;
+        overflow: hidden;
+        isolation: isolate;
+        background: radial-gradient(ellipse at 50% 42%, #f5fadd 0%, var(--pale) 57%, #d2ec83 100%);
+        border-radius: 34px 34px 34px 8px;
+        box-shadow: 0 22px 50px #34451d38;
+      }
+      .gharnic-hero-motion .hero-photo {
+        position: absolute; inset: 0; width: 100%; height: 100%;
+        box-shadow: none; border-radius: inherit;
+      }
+      .gharnic-hero-motion #gharnic-hero-scene {
+        position: absolute; width: 100%; height: 100%; inset: 0;
+        display: block; visibility: hidden;
+      }
+      .gharnic-hero-motion.is-ready .hero-photo { visibility: hidden; }
+      .gharnic-hero-motion.is-ready #gharnic-hero-scene { visibility: visible; }
+      .gharnic-motion-toggle {
+        position: absolute; z-index: 2; right: 12px; bottom: 12px;
+        border: 1px solid #34451d40; border-radius: 999px; cursor: pointer;
+        background: #f6fae7ed; color: var(--ink);
+        font: 700 12px/1.2 Inter, Arial, sans-serif; padding: 9px 12px;
+      }
+      .gharnic-motion-toggle:focus-visible { outline: 3px solid var(--charcoal); outline-offset: 3px; }
+      @media (max-width: 800px) { .gharnic-hero-motion { height: 340px; } }
+      @media (max-width: 540px) {
+        .gharnic-hero-motion { height: min(85vw, 330px); border-radius: 24px 24px 24px 8px; }
+      }
     </style>
     <link rel="canonical" href="https://www.gharnic.com/" />
     <link rel="icon" type="image/png" href="assets/logo.png" />
@@ -479,16 +512,10 @@
             </p>
             <a class="btn" href="#products">Explore our products</a>
           </div>
-          <div>
-            <img
-              alt="Photograph of golden South Indian banana chips in a bowl"
-              class="hero-photo"
-              fetchpriority="high"
-              src="assets/hero-banana-chips.png"
-            />
-            <div class="hero-note">
-              Food photography for visual reference only.
-            </div>
+          <div class="gharnic-hero-motion">
+            <img alt="Golden Kerala-style banana chips" class="hero-photo" fetchpriority="high" src="assets/hero-banana-chips.png" />
+            <svg id="gharnic-hero-scene" viewBox="0 0 400 400" role="img" aria-label="GHARNIC Pani Puri Kit preparation, from pack to garnished plate" xmlns="http://www.w3.org/2000/svg"></svg>
+            <button class="gharnic-motion-toggle" type="button" hidden>Pause animation</button>
           </div>
         </div>
       </section>
@@ -848,5 +875,6 @@
       href="https://wa.me/919605129500?text=Hello%20GHARNIC%2C%20I%20would%20like%20to%20enquire."
       >WhatsApp Enquiry</a
     >
+    <script defer src="assets/hero-pani-puri/animation.js"></script>
   </body>
 </html>
